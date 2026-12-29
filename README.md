@@ -1,6 +1,6 @@
 ## **_Hi there! Welcome to my GitHub.😄_** ##
 
-<a href="https://cheul0518.github.io"><picture><source media="(prefers-reduced-motion: reduce)" srcset="watch-still.webp"><img src="watch.webp" width="36%" align="right" alt="Swinging pocket watch. Click to open my main page."></picture></a>
+<a href="https://cheul0518.github.io"><picture><source media="(prefers-reduced-motion: reduce)" srcset="watch-still.webp"><img src="watch.svg" width="36%" align="right" alt="Swinging pocket watch. Click to open my main page."></picture></a>
 
 My name is 김승철(Kay or Cheul). I am currently a Maker teacher at [Daegu Science High School](https://dshs.dge.hs.kr/dshsh/main.do), where I strive to inspire creativity and innovation in my students.
 
